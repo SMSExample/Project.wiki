@@ -2,3 +2,4 @@
 
 
 2.some very relevant and useful video at UDACITY on https://www.udacity.com/course/developing-android-apps--ud853(also pn youtube https://www.youtube.com/playlist?list=PLAwxTw4SYaPnMwH5-FNkErnnq_aSy706S )
+@SMSExample/segroupproject
